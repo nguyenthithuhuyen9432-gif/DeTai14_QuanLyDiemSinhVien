@@ -1,4 +1,4 @@
-# Lớp: 08
+# Lớp: 01
 # ĐỒ ÁN CUỐI KỲ: CẤU TRÚC DỮ LIỆU VÀ GIẢI THUẬT
 ## Đề tài 14: Hệ thống Quản lý điểm sinh viên
 ### Thông tin nhóm
